@@ -88,8 +88,4 @@ This is a personal project, but you can:
 
 ---
 
-## License
-
-No license has been specified yet.  
-If you want to make this open and reusable, consider adding a **LICENSE** file (for example, the MIT License).
 
